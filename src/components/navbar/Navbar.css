@@ -1,0 +1,21 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+    border-bottom: 1px solid #ffff;
+}
+.navbar > h1{
+    color: orange;
+    font-size: 40px;
+}
+.navlinks > a{
+    color: #ffff;
+    text-decoration: none;
+    margin: 0px 10px;
+    font-weight: 600;
+}
+a:hover{
+    color: orange;
+    font-style: italic;
+}
